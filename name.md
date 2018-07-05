@@ -1,3 +1,4 @@
+```yaml
 aliases:
     en:
         - name
@@ -12,4 +13,4 @@ description:
     lt: Žodis ar žodžiai siejami su tapatybe.
     cn: 引用身份的词
     ru: Токен, который ссылается на личность.
-    
+```
