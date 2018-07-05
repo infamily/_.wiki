@@ -1,4 +1,4 @@
-```
+```yaml
 aliases:
     en:
         - date
