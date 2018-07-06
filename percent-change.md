@@ -2,6 +2,10 @@
 aliases:
     en:
         - percent change
+    cn:
+        - 百分比变化
+    lt:
+        - procentinis pokytis
 description:
     en: Percent increase and percent decrease are measures of percent change, which is the extent to which a variable gains or loses intensity, magnitude, extent, or value.
 
