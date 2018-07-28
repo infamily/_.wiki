@@ -8,6 +8,6 @@ aliases:
     - 任务
 ```
 
-# infintiy task 0.1
+## infintiy task 0.1
 ```yaml
 ```
