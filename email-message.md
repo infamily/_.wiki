@@ -14,7 +14,7 @@ descriptions:
 
 ## rfc 2822
 ```yaml
-# clients=indb.Csv
+# clients=PyPI:indb.Csv
 "*": _:email-message#rfc-2822
 0:
   "*": _:title#bytes
@@ -22,7 +22,7 @@ descriptions:
 
 ## gmail 1.0
 ```yaml
-# clients=indb.Csv
+# clients=PyPI:indb.Csv==0.0.6
 "_:extends": _:email-message#rfc-2822
 "*": _:email-message#gmail-10
 1:
