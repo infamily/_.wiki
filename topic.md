@@ -10,11 +10,11 @@ descriptions:
     en: part of content that is described by the rest of the content
 ```
 
-## google-plus-subtools
+## google-plus-subtools-01
 ```yaml
 # clients=PyPI:subtools.selenium.google.GooglePlus
 '*': '_:topic'
-url: {'*': '.'}
+url: {'*': '_:source'}
 body: {'*': '_:body'}
 comments:
 - {'*': '_:comment'}
