@@ -16,12 +16,15 @@ descriptions:
 ## google-plus-01
 ```yaml
 # clients=PyPI:subtools.selenium.google.GooglePlus
-*: _:topic
-url: {'*': '_:.'}
+'*': '_:topic'
+body: {'*': '_:body'}
+comments:
+- {'*': '_:comment'}
 date: {'*': '_:date#isoformat|lambda _:_.gplus_date(_, logged)'}
-body: {'*': '.:body'}
-comments: [{'*': '_:comment'}]
-photos: [{'*': '_:cover-photo'}]
 logged: {'*': '_:get-time'}
-media: {'link': {'*': '_:media-url'}}
+media:
+  link: {'*': '_:media-url'}
+photos:
+- {'*': '_:cover-image'}
+url: {'*': '_:media-url'}
 ```
