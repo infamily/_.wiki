@@ -9,9 +9,6 @@ aliases:
 descriptions:
     en: part of content that is described by the rest of the content
 ```
-## infinity-topic-01
-```yaml
-```
 
 ## google-plus-01
 ```yaml
