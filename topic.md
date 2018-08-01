@@ -23,5 +23,5 @@ media:
   link: {'*': '_:media-url'}
 photos:
 - {'*': '_:cover-image'}
-url: {'*': '_:media-url'}
+url: {'*': '.'}
 ```
