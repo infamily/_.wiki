@@ -14,7 +14,7 @@ descriptions:
 ```yaml
 # clients=PyPI:subtools.selenium.google.GooglePlus
 '*': '_:topic'
-url: {'*': '_:source'}
+url: {'*': '-'}
 body: {'*': '_:body'}
 comments:
 - {'*': '_:comment'}
