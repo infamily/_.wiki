@@ -26,5 +26,5 @@ media:
 photo_urls: {'*': '_:photo-urls'}
 photos:
 - {'*': '_:cover-image'}
-*reply: {'*': '_:write-comment', '@': ['GooglePlus.reply']}
+_reply: {'*': '_:write-comment', '@': ['GooglePlus.reply']}
 ```
