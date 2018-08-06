@@ -26,4 +26,5 @@ media:
 photo_urls: {'*': '_:photo-urls'}
 photos:
 - {'*': '_:cover-image'}
+.reply: {'*': '_:reply'}
 ```
