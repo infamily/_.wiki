@@ -21,7 +21,9 @@ comments:
 date: {'*': '_:date#isoformat|lambda _:_.gplus_date(_, logged)'}
 logged: {'*': '_:get-time'}
 media:
+  '*': '_:media'
   link: {'*': '_:media-url'}
+photo_urls: {'*': '_:photo-urls'}
 photos:
 - {'*': '_:cover-image'}
 ```
