@@ -3,9 +3,9 @@ aliases:
   en:
     - username
   lt:
-    - vartotojas
+    - vartotojo vardas
   cn:
-    - 用户
+    - 用户名
   ja:
-    - 利用者
+    - 利用者名
 ```
