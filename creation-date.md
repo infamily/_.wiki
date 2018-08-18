@@ -7,8 +7,5 @@ description:
 ```
 
 ## isoformat
-```yaml
-```
+
 ## unix_seconds
-```yaml
-```
