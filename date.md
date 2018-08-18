@@ -8,5 +8,3 @@ descriptions:
     en: particular day represented within a calendar system
 ```
 ## isoformat
-```yaml
-```
