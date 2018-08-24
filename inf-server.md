@@ -7,7 +7,12 @@ aliases:
   ja: ['inf サーバ']
   de: ['inf server']
 ```
-## version 1
+
+## api-version-1
+```yaml
+```
+
+## backends-version-1
 
 ### transactions.hourpricesnapshot
 ```yaml
