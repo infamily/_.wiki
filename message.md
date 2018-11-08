@@ -12,8 +12,9 @@ descriptions:
 
 ## VERSION-1
 ```yaml
-"text": _:body-text
-"sender": _:sender
+'*': '_:message'
+'text': {'*': '_:body-text'}
+'sender': {'*': '_:sender'}
 ```
 
 ## irc-message-01
