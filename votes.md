@@ -1,9 +1,9 @@
 ```yaml
 aliases:
-  en: ['vote']
+  en: ['votes']
   cn: ['投票']
   ru: ['голосование']
-  lt: ['balsas']
+  lt: ['balsai']
   ja: ['投票']
-  de: ['Abstimmung']
+  de: ['Stimmen']
 ```
