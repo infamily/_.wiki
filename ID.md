@@ -6,4 +6,6 @@ aliases:
   lt: ['Nr.']
   ru: ['но.']
   de: ['Nr.']
+descriptions:
+  en: Sequence ID.
 ```
