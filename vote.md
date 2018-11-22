@@ -7,3 +7,12 @@ aliases:
   ja: ['投票']
   de: ['Stimmen']
 ```
+
+# numeric vote
+```yaml
+```
+
+# binary vote
+```yaml
+
+```
