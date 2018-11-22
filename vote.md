@@ -8,11 +8,11 @@ aliases:
   de: ['Stimmen']
 ```
 
-# numeric vote
+## numeric vote
 ```yaml
 ```
 
-# binary vote
+## binary vote
 ```yaml
 
 ```
