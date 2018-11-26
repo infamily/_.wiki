@@ -7,6 +7,10 @@ aliases:
     lt:
         - vardas
         - pavadinimas
+    ru:
+        - название
+    ja:
+        - 名称
 
 description:
     en: The token that is reference to an identity.
