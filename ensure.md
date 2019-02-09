@@ -1,10 +1,8 @@
 ```yaml
 aliases:
-  en: ['ensure']
-  ru: ['обеспечивать']
-  ja: ['確保']
-  cn: ['确保']
-  lt: ['užtikrinimas']
-descriptions:
-  en: 
+  en: make sure
+  cn: 保障
+  ru: обеспечивать
+  lt: užtikrinimas
+  ja: 保証
 ```
