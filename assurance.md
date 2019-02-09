@@ -1,6 +1,6 @@
 ```yaml
 aliases:
-  en: make sure
+  en: assurance
   cn: 保障
   ru: обеспечивать
   lt: užtikrinimas
