@@ -1,4 +1,5 @@
 ```yaml
+aliases:
   en: ['livelihood']
   cn: ['生活']
   lt: ['gyvenimas']
