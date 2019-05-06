@@ -9,6 +9,7 @@ descriptions:
 
 ## generic
 ```yaml
+title: {'*': '_:title'}
 body: {'*': '_:body'}
 comments:
 - {'*': '_:comment'}
