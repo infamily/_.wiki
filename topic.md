@@ -7,6 +7,13 @@ descriptions:
     en: part of content that is described by the rest of the content
 ```
 
+## generic
+```yaml
+body: {'*': '_:body'}
+comments:
+- {'*': '_:comment'}
+```
+
 ## google-plus
 ```yaml
 '*': '_:topic'
